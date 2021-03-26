@@ -63,6 +63,16 @@ Developing a model which predicts the traffic signal board based on images or vi
 
 # 5. Saving the model.
 
+# Building a GUI using above sequential model
+
+![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%202/Screen%20shots/step%205_1.PNG)
+
+![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%202/Screen%20shots/step%205_2.PNG)
+
+![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%202/Screen%20shots/step%205_3.PNG)
+
+![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%202/Screen%20shots/step%205_4.PNG)
+
 # Some random outputs
 
 ![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%202/Screen%20shots/Detector%20-%204.PNG)
