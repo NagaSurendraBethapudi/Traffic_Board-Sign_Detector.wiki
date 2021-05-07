@@ -122,6 +122,12 @@ for image_path in glob.glob(r'C:\Users\suren\Pictures\Camera Roll\Traffi_Signs\*
 
 
 ## 11. Output
+
+[Input Video ](https://drive.google.com/file/d/1nhNav9Jxb94P7FvTpcssORKYXSJ6ioXz/view)
+
+[Output Video ](https://drive.google.com/file/d/18OC1aweRrJ7kha6eYTE4WErzCjAF1TkP/view)
+
+
 ![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%203/Screen%20Shots/prediction.jpg)
 
 ![](https://github.com/NagaSurendraBethapudi/Traffic_Board-Sign_Detector/blob/main/Increment%203/Screen%20Shots/Video-Output.jpg)
