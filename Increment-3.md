@@ -1,5 +1,17 @@
 # Traffic Board Sign Detector
 
+***
+## Video Link :
+
+Project Intro
+[Part 1](https://drive.google.com/file/d/10bLT0pG4dBbKDJM3Zh2ODfVjM36mryLP/view?usp=sharing)
+
+Increment 2
+[Part 2](https://drive.google.com/file/d/1yje90RqF3U5pM1IGa5UbLb9xoWaskfgF/view?usp=sharing)
+
+Increment 3
+[Part 3](https://drive.google.com/file/d/1ogYYy_ZCvZ55juxZIqaNRsqKKtT8leI7/view?usp=sharing)
+
 #### Team Member1 
 
 Name : Naga Surendra Bethapudi
